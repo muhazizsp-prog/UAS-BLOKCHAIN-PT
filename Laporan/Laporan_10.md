@@ -5,7 +5,7 @@
 **Proyek Smart Contract:** PharmaTrace (`totalBatch`, `admin`, `getDetailBatch`)
 
 ## Anggota Kelompok
-- Nama 1 (NIM)
+- Nama 1 (2530801095)
 - Nama 2 (NIM)
 - Nama 3 (NIM)
 
