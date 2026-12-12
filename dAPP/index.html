@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PharmaTrace</title>
+  <link rel="stylesheet" href="global.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/ethers/6.7.0/ethers.umd.min.js"></script>
+</head>
+<body>
+  <header>
+    <h1>PharmaTrace</h1>
+  </header>
+
+  <nav class="menu">
+    <a href="#seksi-wallet">Wallet</a>
+    <a href="#seksi-data">Data Batch</a>
+    <a href="#seksi-daftar">Tambah Batch</a>
+    <a href="#seksi-status">Update Logistik</a>
+    <a href="#seksi-transfer">Transfer</a>
+    <a href="#seksi-feed">Live Feed</a>
+  </nav>
+
+  <main>
+    <section class="card" id="seksi-wallet">
+      <h2>Koneksi Wallet</h2>
+      <button id="btnConnect">Connect Wallet</button>
+      <p>Address: <span id="address">-</span></p>
+      <p>Saldo: <span id="saldo">-</span></p>
+    </section>
+
+    <section class="card" id="seksi-data">
+      <h2>Data Batch Obat On-Chain</h2>
+      <p>Total Batch: <span id="jumlah">-</span> | Admin: <span id="admin">-</span></p>
+      <button id="btnRefresh">Refresh Dashboard</button>
+      <div id="daftar"></div>
+
+      <hr style="border:none; border-top:1px solid var(--garis); margin:18px 0;">
+      <label for="pilihRantaiBatch">Lacak Rantai Kepemilikan Batch</label>
+      <select id="pilihRantaiBatch"></select>
+      <button id="btnRantai">Muat Rantai Kepemilikan</button>
+      <div id="hasilRantai"></div>
+    </section>
+
+    <section class="card" id="seksi-daftar">
+      <h2>Tambah Batch Obat Baru</h2>
+      <label for="namaProduk">Nama Produk</label>
+      <input id="namaProduk" placeholder="Contoh: Paracetamol 500mg">
+      <label for="jumlahProduk">Jumlah Unit</label>
+      <input id="jumlahProduk" type="number" min="1" placeholder="Contoh: 1000">
+      <label for="suhuPenyimpanan">Suhu Penyimpanan (°C)</label>
+      <input id="suhuPenyimpanan" type="number" placeholder="Contoh: 25">
+      <label for="lokasiAwal">Lokasi Awal</label>
+      <input id="lokasiAwal" placeholder="Contoh: Pabrik Bandung">
+      <label for="tanggalKedaluwarsa">Tanggal Kedaluwarsa (YYYY-MM-DD HH:MM)</label>
+      <input id="tanggalKedaluwarsa" value="2030-12-31 23:59">
+      <button id="btnDaftar">Daftarkan Batch</button>
+      <p id="elPanen" class="tx">Belum ada batch baru didaftarkan.</p>
+    </section>
+
+    <section class="card" id="seksi-status">
+      <h2>Update Logistik & Status Batch</h2>
+      <label for="pilihBatch">Pilih Batch</label>
+      <select id="pilihBatch"></select>
+      <label for="lokasiBaru">Lokasi Baru</label>
+      <input id="lokasiBaru" placeholder="Contoh: Gudang Surabaya">
+      <label for="pilihStatus">Status Baru</label>
+      <select id="pilihStatus">
+        <option value="">-- Pilih Status --</option>
+        <option value="0">0 - Diproduksi</option>
+        <option value="1">1 - DalamPengiriman</option>
+        <option value="2">2 - DiterimaApotek</option>
+        <option value="3">3 - Ditolak</option>
+        <option value="4">4 - Dikembalikan</option>
+        <option value="5">5 - Dibuang</option>
+      </select>
+      <button id="btnKirim">Kirim Transaksi</button>
+      <p id="elTx" class="tx">Belum ada transaksi.</p>
+    </section>
+
+    <section class="card" id="seksi-transfer">
+      <h2>Transfer Kepemilikan Batch</h2>
+      <label for="pilihTransferBatch">Pilih Batch</label>
+      <select id="pilihTransferBatch"></select>
+      <label for="penerimaBaru">Alamat Wallet Penerima</label>
+      <input id="penerimaBaru" placeholder="0x... (misal Account #1 dari Hardhat)">
+      <label for="namaPemilikBaru">Nama Pemilik Baru</label>
+      <input id="namaPemilikBaru" placeholder="Contoh: Apotek Sehat">
+      <button id="btnTransfer">Transfer Kepemilikan</button>
+      <p id="elTransfer" class="tx">Belum ada transfer.</p>
+    </section>
+
+    <section class="card" id="seksi-feed">
+      <h2>Live Feed Aktivitas</h2>
+      <label for="pilihFeedBatch">Filter Event per Batch</label>
+      <select id="pilihFeedBatch">
+        <option value="">Semua batch</option>
+      </select>
+      <button id="btnFilterFeed">Tampilkan Feed Batch Ini</button>
+      <div id="elFeed"></div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

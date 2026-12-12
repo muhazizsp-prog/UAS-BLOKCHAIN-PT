@@ -1,0 +1,318 @@
+/* =========================================================
+   PharmaTrace dApp — Modern MedTech & Web3 Investor Theme
+   ========================================================= */
+:root {
+  --navy: #0b1f3a;
+  --teal-gelap: #0f5257;
+  --teal: #0d9488;
+  --teal-terang: #14b8a6;
+  --teal-pucat: #ccfbf1;
+  --latar: #f1f5f9;
+  --kartu: #ffffff;
+  --permukaan: #f8fafc;
+  --teks: #0f172a;
+  --teks-redup: #64748b;
+  --garis: #e2e8f0;
+  --amber: #d97706;
+  --amber-pucat: #fef3c7;
+  --biru: #2563eb;
+  --biru-pucat: #dbeafe;
+  --hijau: #059669;
+  --hijau-pucat: #d1fae5;
+  --merah: #dc2626;
+  --merah-pucat: #fee2e2;
+  --radius: 14px;
+  --bayangan: 0 4px 20px rgba(15, 23, 42, 0.06);
+  --bayangan-hover: 0 10px 28px rgba(13, 148, 136, 0.12);
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  font-family: "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  font-size: 15.5px;
+  line-height: 1.6;
+  color: var(--teks);
+  background:
+    radial-gradient(circle at 15% 0%, rgba(13, 148, 136, 0.08), transparent 40%),
+    radial-gradient(circle at 85% 10%, rgba(37, 99, 235, 0.06), transparent 35%),
+    var(--latar);
+}
+
+/* ----- Header Hero ----- */
+header {
+  background: linear-gradient(135deg, var(--navy) 0%, var(--teal-gelap) 55%, var(--teal) 100%);
+  color: #ffffff;
+  padding: 36px 20px 32px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+
+header h1 {
+  margin: 0 0 6px;
+  font-size: 2.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+
+header .subtitle {
+  margin: 0 auto;
+  display: inline-block;
+  padding: 4px 14px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+/* ----- Sticky Glass Navbar ----- */
+.menu {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  background: rgba(11, 31, 58, 0.88);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  padding: 10px 16px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.menu a {
+  color: #cbd5e1;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.88rem;
+  padding: 7px 14px;
+  border-radius: 999px;
+  transition: all 0.2s ease;
+}
+
+.menu a:hover {
+  background: var(--teal);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+/* ----- Main & Cards ----- */
+section { scroll-margin-top: 74px; }
+
+main {
+  max-width: 920px;
+  margin: 0 auto;
+  padding: 28px 18px 60px;
+}
+
+.card {
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: var(--radius);
+  box-shadow: var(--bayangan);
+  padding: 24px 26px;
+  margin-bottom: 22px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: var(--bayangan-hover);
+}
+
+.card h2 {
+  margin: 0 0 16px;
+  font-size: 1.18rem;
+  font-weight: 700;
+  color: var(--navy);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 2px solid var(--latar);
+  padding-bottom: 10px;
+}
+
+.card p {
+  margin: 10px 0;
+  word-break: break-word;
+}
+
+/* ----- Highlight Address, Saldo, Admin ----- */
+#address, #admin, #saldo, #jumlah, #status {
+  font-weight: 600;
+  color: var(--navy);
+}
+
+#address, #admin {
+  font-family: "Consolas", "Courier New", monospace;
+  font-size: 0.9rem;
+  background: var(--permukaan);
+  padding: 2px 8px;
+  border-radius: 6px;
+  border: 1px solid var(--garis);
+}
+
+#saldo {
+  color: var(--hijau);
+  font-weight: 700;
+}
+
+/* ----- Form Inputs & Buttons ----- */
+label {
+  display: block;
+  font-size: 0.88rem;
+  font-weight: 600;
+  margin: 12px 0 5px;
+  color: var(--teks-redup);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+input, select {
+  width: 100%;
+  padding: 11px 14px;
+  margin: 2px 0 10px;
+  font: inherit;
+  color: var(--teks);
+  background: var(--permukaan);
+  border: 1.5px solid var(--garis);
+  border-radius: 10px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+input:focus, select:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: var(--teal);
+  box-shadow: 0 0 0 4px rgba(13, 148, 136, 0.14);
+}
+
+button {
+  font: inherit;
+  font-weight: 600;
+  color: #ffffff;
+  background: linear-gradient(135deg, var(--teal) 0%, var(--teal-gelap) 100%);
+  border: none;
+  border-radius: 10px;
+  padding: 11px 20px;
+  margin: 8px 8px 8px 0;
+  cursor: pointer;
+  box-shadow: 0 4px 12px rgba(13, 148, 136, 0.22);
+  transition: transform 0.15s ease, box-shadow 0.2s ease, filter 0.2s ease;
+}
+
+button:hover {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(13, 148, 136, 0.3);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* ----- Kartu Batch Dashboard ----- */
+.kartu {
+  background: var(--permukaan);
+  border: 1px solid var(--garis);
+  border-left: 5px solid var(--teal);
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin: 12px 0;
+  transition: transform 0.15s ease, border-color 0.2s ease;
+}
+
+.kartu:hover {
+  transform: translateX(3px);
+  border-left-color: var(--navy);
+}
+
+.kartu strong {
+  color: var(--navy);
+  font-size: 1.02rem;
+}
+
+.kartu small {
+  color: var(--teks-redup);
+}
+
+/* ----- Status Transaksi Pill ----- */
+.tx {
+  border-radius: 10px;
+  padding: 12px 14px;
+  margin: 12px 0 0;
+  font-size: 0.92rem;
+  font-weight: 600;
+  background: var(--permukaan);
+  border: 1px solid var(--garis);
+  color: var(--teks-redup);
+  word-break: break-word;
+}
+
+.tx-signing {
+  background: var(--amber-pucat);
+  border-color: var(--amber);
+  color: #92400e;
+}
+
+.tx-pending {
+  background: var(--biru-pucat);
+  border-color: var(--biru);
+  color: #1e40af;
+}
+
+.tx-confirmed {
+  background: var(--hijau-pucat);
+  border-color: var(--hijau);
+  color: #065f46;
+}
+
+.tx-gagal {
+  background: var(--merah-pucat);
+  border-color: var(--merah);
+  color: #991b1b;
+}
+
+/* ----- Live Feed Event ----- */
+#elFeed {
+  margin-top: 14px;
+}
+
+#elFeed .item {
+  background: var(--permukaan);
+  border: 1px solid var(--garis);
+  border-left: 5px solid var(--amber);
+  border-radius: 10px;
+  padding: 12px 15px;
+  margin: 10px 0;
+  animation: muncul 0.25s ease-out;
+}
+
+@keyframes muncul {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.feed-judul {
+  font-weight: 700;
+  color: var(--navy);
+  margin-bottom: 3px;
+}
+
+.feed-meta {
+  font-size: 0.84rem;
+  color: var(--teks-redup);
+  overflow-wrap: anywhere;
+}
+
+/* ----- Responsif Mobile ----- */
+@media (max-width: 600px) {
+  header h1 { font-size: 1.55rem; }
+  .card { padding: 18px 16px; }
+  button { width: 100%; margin: 6px 0; }
+}
