@@ -1,0 +1,43 @@
+{
+  "D:\\blockchain\\praktikum9-web3\\contracts\\Counter.sol": {
+    "jobHash": "solc-0_8_39-5643e5fb7df1a9172dd098f5332ea223dd5a9e41",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\blockchain\\praktikum9-web3\\artifacts\\contracts\\Counter.sol\\Counter.json"
+    ],
+    "buildInfoPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-4b97678ea842fcfe025a12f0f5aeef4f6e9da09d.json",
+    "buildInfoOutputPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-4b97678ea842fcfe025a12f0f5aeef4f6e9da09d.output.json",
+    "typeFilePath": "D:\\blockchain\\praktikum9-web3\\artifacts\\contracts\\Counter.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\blockchain\\praktikum9-web3\\artifacts",
+    "emitsTypeDeclarations": true
+  },
+  "D:\\blockchain\\praktikum9-web3\\contracts\\Counter.t.sol": {
+    "jobHash": "solc-0_8_39-8ffa0a8d10cc217e0f08a5ee2358b2c3380a23d0",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\blockchain\\praktikum9-web3\\artifacts\\contracts\\Counter.t.sol\\CounterTest.json"
+    ],
+    "buildInfoPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-4b97678ea842fcfe025a12f0f5aeef4f6e9da09d.json",
+    "buildInfoOutputPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-4b97678ea842fcfe025a12f0f5aeef4f6e9da09d.output.json",
+    "wasm": false,
+    "artifactsDirectory": "D:\\blockchain\\praktikum9-web3\\artifacts",
+    "emitsTypeDeclarations": false
+  },
+  "D:\\blockchain\\praktikum9-web3\\contracts\\PharmaTrace.sol": {
+    "jobHash": "solc-0_8_39-f40122820cc7f1d7a677de9ffa154b88c71c85ab",
+    "isolated": false,
+    "compilerType": "solc",
+    "artifactPaths": [
+      "D:\\blockchain\\praktikum9-web3\\artifacts\\contracts\\PharmaTrace.sol\\PharmaTrace.json"
+    ],
+    "buildInfoPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-f40122820cc7f1d7a677de9ffa154b88c71c85ab.json",
+    "buildInfoOutputPath": "D:\\blockchain\\praktikum9-web3\\artifacts\\build-info\\solc-0_8_39-f40122820cc7f1d7a677de9ffa154b88c71c85ab.output.json",
+    "typeFilePath": "D:\\blockchain\\praktikum9-web3\\artifacts\\contracts\\PharmaTrace.sol\\artifacts.d.ts",
+    "wasm": false,
+    "artifactsDirectory": "D:\\blockchain\\praktikum9-web3\\artifacts",
+    "emitsTypeDeclarations": true
+  }
+}
