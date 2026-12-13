@@ -5,9 +5,10 @@
 **Proyek Smart Contract:** PharmaTrace (`updateLogistik`)
 
 ## Anggota Kelompok
-- Nama 1 (NIM)
-- Nama 2 (NIM)
-- Nama 3 (NIM)
+- Muhammad Aziz Susilo Purnomo (2530801095)
+- Muhammad Suyuthi Yahya (2530801098)
+- Muhammad Toro Haikal (2530801086)
+- Wildan Wahid Muttaqin (2530801091)
 
 ---
 
